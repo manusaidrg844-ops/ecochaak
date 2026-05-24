@@ -1,0 +1,39 @@
+name: ecochaak
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  cloud_firestore: ^6.3.0
+  firebase_auth: ^6.4.0
+  firebase_core: ^4.7.0
+  flutter:
+    sdk: flutter
+  flutter_facebook_auth: ^7.1.6
+  flutter_map: ^6.0.0
+  google_fonts: ^8.0.2
+  google_sign_in: ^6.2.1
+  latlong2: ^0.9.0
+  url_launcher: ^6.1.12
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.jpeg
+    - assets/fondo.jpg
+    - assets/fondo_unirse.jpeg
+    - assets/reciclando_sin_fondo.png
+    - assets/facebook_logo.png
+    - assets/google_logo.png
+    - assets/fondouno.png
+    - assets/imagen_pantallados.png
+    - assets/fondo_usuario.png
+    - assets/fondo_reciclaje.png  
